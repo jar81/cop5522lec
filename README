@@ -1,0 +1,47 @@
+PROJECT 1
+
+TEAM:
+    Michael Johannsen
+    Braden Messbarger
+    Jose Ramirez
+
+DIVISION OF LABOR:
+    Michael - External Command Execution, Built-In = 'jobs'
+    Braden - Parsing, Environmental Variables, Prompt, $PATH Search, Built-In = 'exit' & 'echo ARGS'
+    Jose - Tilde Expansion, Built-In = 'cd PATH'
+    I/O Redirection - Michael & Jose
+    Piping - Braden & Jose
+    Background Processing - Michael & Braden
+
+CONTENTS OF TAR WITH DESCRIPTIONS:
+    README = Project breakdown with compiling instructions and known issues
+    parser.c = Contains "tokenlist" object (structure and unique functions)
+    main.c = Implements shell user interface and generates single executable called 'shell'
+    makefile = Rules to compile and link *.c files
+
+HOW TO COMPILE USING Makefile:
+    Place 'main.c', 'parser.c' and 'makefile' into a directory
+    Open command terminal and navigate to directory that contains files via 'cd' command
+    Once in correct directory, type 'make' into command terminal and hit 'ENTER' keyboard
+        - A new executable will be created and added to directory
+    To run executable, type 'shell' into command terminal and hit 'ENTER' on keyboard
+
+KNOWN ISSUES (BUGS OR UNFINISHED CODE):
+
+SPECIAL CONSIDERATIONS:
+    Included below is a list of references to resources used to assist with understanding
+    certain libraries and their functions.
+
+    We used usleep() before the command prompt as a workaround to background processes overlapping output
+    with our prompt.
+
+    We also included error checking in the piping, which will print out the command that fails in the pipe.
+    We were unsure if this was needed, but figured it would be helpful.
+
+KNOWN BUGS:
+
+References:
+https://www.geeksforgeeks.org/chdir-in-c-language-with-examples/
+https://www.geeksforgeeks.org/dynamic-memory-allocation-in-c-using-malloc-calloc-free-and-realloc/
+https://www.geeksforgeeks.org/input-output-system-calls-c-create-open-close-read-write/
+https://www.geeksforgeeks.org/exec-family-of-functions-in-c/
